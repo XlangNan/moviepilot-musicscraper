@@ -1,0 +1,14 @@
+{
+  "musicscraper": {
+    "id": "musicscraper",
+    "name": "网易云音乐库工具箱",
+    "description": "歌单同步到 Navidrome、歌手头像下载、封面/歌词刮削(网易云/QQ音乐/酷我音乐)、新文件自动监控刮削。",
+    "version": "1.0.0",
+    "author": "xlangnan",
+    "icon": "Moviepilot_A.png",
+    "level": 1,
+    "history": {
+      "1.0.0": "首个版本:歌单同步、歌手头像、封面歌词刮削、自动监控新文件"
+    }
+  }
+}
